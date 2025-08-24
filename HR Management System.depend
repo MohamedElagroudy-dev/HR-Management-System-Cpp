@@ -1,0 +1,295 @@
+# depslib dependency file v1.0
+1684928738 source:d:\hr management system\src\department.cpp
+	"Department.h"
+
+1683625216 d:\hr management system\include\department.h
+	<iostream>
+	<cstring>
+
+1684041218 source:d:\hr management system\main.cpp
+	<iostream>
+	<cstring>
+	<windows.h>
+	<cstdlib>
+	"Department.h"
+	"HR_system.h"
+	"Benefits.h"
+	"HealthBenefit.h"
+	"DentalBenefit.h"
+
+1683956452 source:d:\hr management system\src\employee.cpp
+	"Employee.h"
+
+1683877670 d:\hr management system\include\employee.h
+	<iostream>
+	<cstring>
+	<windows.h>
+	"Department.h"
+
+1683527468 source:d:\hr management system\src\commission_employee.cpp
+	"commission_employee.h"
+
+1683527468 d:\hr management system\include\commission_employee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683871738 source:d:\hr management system\src\hourlyemployee.cpp
+	"Hourlyemployee.h"
+
+1683527468 d:\hr management system\include\hourlyemployee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683527468 source:d:\hr management system\src\manager_employee.cpp
+	"Manager_employee.h"
+
+1683527468 d:\hr management system\include\manager_employee.h
+	"Employee.h"
+	"salariedemployee.h"
+	<iostream>
+	<cstring>
+
+1683884900 source:d:\hr management system\src\salariedemployee.cpp
+	"salariedemployee.h"
+
+1683527468 d:\hr management system\include\salariedemployee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683956474 source:d:\hr management system\src\hr_system.cpp
+	"HR_system.h"
+	"salariedemployee.h"
+	"Hourlyemployee.h"
+	"commission_employee.h"
+	"Manager_employee.h"
+	"Department.h"
+
+1683877670 d:\hr management system\include\hr_system.h
+	<iostream>
+	<cstring>
+	<windows.h>
+	"Employee.h"
+
+1683786730 source:d:\hr management system\src\benefits.cpp
+	"Benefits.h"
+
+1683804972 d:\hr management system\include\benefits.h
+	<iostream>
+	<cstring>
+	<Employee.h>
+
+1683804214 source:d:\hr management system\src\healthbenefit.cpp
+	"HealthBenefit.h"
+
+1684050400 d:\hr management system\include\healthbenefit.h
+	<iostream>
+	<cstring>
+	<Benefits.h>
+
+1683804200 source:d:\hr management system\src\dentalbenefit.cpp
+	"DentalBenefit.h"
+
+1684050400 d:\hr management system\include\dentalbenefit.h
+	<iostream>
+	<cstring>
+	<Benefits.h>
+
+1684073618 source:d:\hr_management\hr management system\main.cpp
+	<iostream>
+	<cstring>
+	<windows.h>
+	<cstdlib>
+	"Department.h"
+	"HR_system.h"
+	"Benefits.h"
+	"HealthBenefit.h"
+	"DentalBenefit.h"
+
+1683657616 d:\hr_management\hr management system\include\department.h
+	<iostream>
+	<cstring>
+
+1683910071 d:\hr_management\hr management system\include\hr_system.h
+	<iostream>
+	<cstring>
+	<windows.h>
+	"Employee.h"
+
+1683910071 d:\hr_management\hr management system\include\employee.h
+	<iostream>
+	<cstring>
+	<windows.h>
+	"Department.h"
+
+1683837373 d:\hr_management\hr management system\include\benefits.h
+	<iostream>
+	<cstring>
+	<Employee.h>
+
+1684082800 d:\hr_management\hr management system\include\healthbenefit.h
+	<iostream>
+	<cstring>
+	<Benefits.h>
+
+1684082800 d:\hr_management\hr management system\include\dentalbenefit.h
+	<iostream>
+	<cstring>
+	<Benefits.h>
+
+1683819131 source:d:\hr_management\hr management system\src\benefits.cpp
+	"Benefits.h"
+
+1683559869 source:d:\hr_management\hr management system\src\commission_employee.cpp
+	"commission_employee.h"
+
+1683559869 d:\hr_management\hr management system\include\commission_employee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683836600 source:d:\hr_management\hr management system\src\dentalbenefit.cpp
+	"DentalBenefit.h"
+
+1683911416 source:d:\hr_management\hr management system\src\department.cpp
+	"Department.h"
+
+1683988852 source:d:\hr_management\hr management system\src\employee.cpp
+	"Employee.h"
+
+1683836614 source:d:\hr_management\hr management system\src\healthbenefit.cpp
+	"HealthBenefit.h"
+
+1683904138 source:d:\hr_management\hr management system\src\hourlyemployee.cpp
+	"Hourlyemployee.h"
+
+1683559869 d:\hr_management\hr management system\include\hourlyemployee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683988875 source:d:\hr_management\hr management system\src\hr_system.cpp
+	"HR_system.h"
+	"salariedemployee.h"
+	"Hourlyemployee.h"
+	"commission_employee.h"
+	"Manager_employee.h"
+	"Department.h"
+
+1683559869 d:\hr_management\hr management system\include\salariedemployee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683559869 d:\hr_management\hr management system\include\manager_employee.h
+	"Employee.h"
+	"salariedemployee.h"
+	<iostream>
+	<cstring>
+
+1683559869 source:d:\hr_management\hr management system\src\manager_employee.cpp
+	"Manager_employee.h"
+
+1683917301 source:d:\hr_management\hr management system\src\salariedemployee.cpp
+	"salariedemployee.h"
+
+1684041218 source:d:\programming\projects\hr management system\main.cpp
+	<iostream>
+	<cstring>
+	<windows.h>
+	<cstdlib>
+	"Department.h"
+	"HR_system.h"
+	"Benefits.h"
+	"HealthBenefit.h"
+	"DentalBenefit.h"
+
+1683625216 d:\programming\projects\hr management system\include\department.h
+	<iostream>
+	<cstring>
+
+1683877670 d:\programming\projects\hr management system\include\hr_system.h
+	<iostream>
+	<cstring>
+	<windows.h>
+	"Employee.h"
+
+1683877670 d:\programming\projects\hr management system\include\employee.h
+	<iostream>
+	<cstring>
+	<windows.h>
+	"Department.h"
+
+1683804972 d:\programming\projects\hr management system\include\benefits.h
+	<iostream>
+	<cstring>
+	<Employee.h>
+
+1684050400 d:\programming\projects\hr management system\include\healthbenefit.h
+	<iostream>
+	<cstring>
+	<Benefits.h>
+
+1684050400 d:\programming\projects\hr management system\include\dentalbenefit.h
+	<iostream>
+	<cstring>
+	<Benefits.h>
+
+1683786730 source:d:\programming\projects\hr management system\src\benefits.cpp
+	"Benefits.h"
+
+1683527468 source:d:\programming\projects\hr management system\src\commission_employee.cpp
+	"commission_employee.h"
+
+1683527468 d:\programming\projects\hr management system\include\commission_employee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683804200 source:d:\programming\projects\hr management system\src\dentalbenefit.cpp
+	"DentalBenefit.h"
+
+1684928738 source:d:\programming\projects\hr management system\src\department.cpp
+	"Department.h"
+
+1683956452 source:d:\programming\projects\hr management system\src\employee.cpp
+	"Employee.h"
+
+1683804214 source:d:\programming\projects\hr management system\src\healthbenefit.cpp
+	"HealthBenefit.h"
+
+1683871738 source:d:\programming\projects\hr management system\src\hourlyemployee.cpp
+	"Hourlyemployee.h"
+
+1683527468 d:\programming\projects\hr management system\include\hourlyemployee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683956474 source:d:\programming\projects\hr management system\src\hr_system.cpp
+	"HR_system.h"
+	"salariedemployee.h"
+	"Hourlyemployee.h"
+	"commission_employee.h"
+	"Manager_employee.h"
+	"Department.h"
+
+1683527468 d:\programming\projects\hr management system\include\salariedemployee.h
+	"Employee.h"
+	<iostream>
+	<cstring>
+
+1683527468 d:\programming\projects\hr management system\include\manager_employee.h
+	"Employee.h"
+	"salariedemployee.h"
+	<iostream>
+	<cstring>
+
+1683527468 source:d:\programming\projects\hr management system\src\manager_employee.cpp
+	"Manager_employee.h"
+
+1683884900 source:d:\programming\projects\hr management system\src\salariedemployee.cpp
+	"salariedemployee.h"
+
